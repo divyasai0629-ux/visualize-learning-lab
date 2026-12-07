@@ -1,80 +1,73 @@
-# Visualize Learning Lab – Interactive DSA Visualizer
+# Welcome to your Lovable project
 
-An interactive web application that helps students understand Data Structures and Algorithms through step-by-step visualizations and animations.
+## Project info
 
-**Live Demo:** https://visualize-learning-lab.vercel.app/
+**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
 
-## Overview
+## How can I edit this code?
 
-Visualize Learning Lab is designed to make complex Data Structures and Algorithms easier to understand. Instead of simply reading algorithm steps, users can observe how operations work through interactive visual representations.
+There are several ways of editing your application.
 
-## Features
+**Use Lovable**
 
-### 1. Sorting Algorithm Visualizer
+Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
 
-Visualize how sorting algorithms compare and rearrange elements.
+Changes made via Lovable will be committed automatically to this repo.
 
-Supported algorithms:
-- Bubble Sort
-- Selection Sort
-- Insertion Sort
-- Merge Sort
-- Quick Sort
+**Use your preferred IDE**
 
-Features:
-- Animated sorting process
-- Color-coded visualization states
-- Random data generation
-- Adjustable animation speed
-- Playback controls
+If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
 
-### 2. Linked List Visualizer
+The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
 
-Explore different types of linked lists and understand their operations through animations.
+Follow these steps:
 
-Supported types:
-- Singly Linked List
-- Doubly Linked List
-- Circular Linked List
+```sh
+# Step 1: Clone the repository using the project's Git URL.
+git clone <YOUR_GIT_URL>
 
-Operations:
-- Node insertion
-- Node deletion
-- Visual representation of node connections
+# Step 2: Navigate to the project directory.
+cd <YOUR_PROJECT_NAME>
 
-### 3. Stack Visualizer
+# Step 3: Install the necessary dependencies.
+npm i
 
-Understand the Last In, First Out (LIFO) principle through visual demonstrations of stack operations.
+# Step 4: Start the development server with auto-reloading and an instant preview.
+npm run dev
+```
 
-### 4. Graph Visualizer
+**Edit a file directly in GitHub**
 
-Explore graph structures through interactive nodes and edges and visualize graph traversal concepts.
+- Navigate to the desired file(s).
+- Click the "Edit" button (pencil icon) at the top right of the file view.
+- Make your changes and commit the changes.
 
-## Technologies Used
+**Use GitHub Codespaces**
 
-- **Frontend:** React
-- **Programming Language:** TypeScript
-- **Build Tool:** Vite
-- **Styling:** Tailwind CSS
-- **UI Components:** Shadcn/UI
-- **Animations:** Framer Motion
-- **Deployment:** Vercel
+- Navigate to the main page of your repository.
+- Click on the "Code" button (green button) near the top right.
+- Select the "Codespaces" tab.
+- Click on "New codespace" to launch a new Codespace environment.
+- Edit files directly within the Codespace and commit and push your changes once you're done.
 
-## How to Use
+## What technologies are used for this project?
 
-1. Open the application using the live demo link.
-2. Select a sorting algorithm or data structure visualizer.
-3. Generate or enter data where supported.
-4. Adjust the animation speed.
-5. Start the visualization and observe the operations step by step.
+This project is built with:
 
-## Purpose
+- Vite
+- TypeScript
+- React
+- shadcn-ui
+- Tailwind CSS
 
-The project aims to make learning Data Structures and Algorithms more interactive and intuitive by converting theoretical concepts into visual demonstrations.
+## How can I deploy this project?
 
-## Developer
+Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
 
-**Divya Sai**  
-Computer Science and Engineering Student
+## Can I connect a custom domain to my Lovable project?
 
-GitHub: https://github.com/divyasai0629-ux
+Yes, you can!
+
+To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+
+Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
