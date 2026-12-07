@@ -71,3 +71,16 @@ Yes, you can!
 To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
 
 Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+## Screenshots
+
+### Homepage
+![Homepage](./screenshots/homepage.png)
+
+### Sorting Algorithm Visualizer
+![Sorting Visualizer](./screenshots/sorting-visualizer.png)
+
+### Linked List Visualizer
+![Linked List Visualizer](./screenshots/linked-list.png)
+
+### Graph Visualizer
+![Graph Visualizer](./screenshots/graph-visualizer.png)
